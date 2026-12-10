@@ -1,18 +1,17 @@
 # 个人文件仓库
 
-## 听书源已迁移
+## 听书源已统一合并
 
-听书源统一在 [smdbhlll/tingshu-sources](https://github.com/smdbhlll/tingshu-sources) 维护：
+书源在 [smdbhlll/tingshu-sources](https://github.com/smdbhlll/tingshu-sources) 维护，
+一条订阅同时提供 **哔哩哔哩仅音频、听友听书和书音FM**：
 
-| 源包 | 新订阅地址 |
-|---|---|
-| 哔哩哔哩仅音频 | <https://smdbhlll.github.io/tingshu-sources/bilibili/external_sources.json> |
-| 听友听书 / 书音FM | <https://smdbhlll.github.io/tingshu-sources/tingyou/external_sources.json> |
+```text
+https://smdbhlll.github.io/tingshu-sources/external_sources.json
+```
 
-每个源包在「我的听书」的「源管理 → 添加」中添加一次。
+在「我的听书」的「源管理 → 添加」中使用上述地址。切换为统一订阅后，移除之前单独添加的B站订阅，避免重复显示。
 
-本仓库原有 `external_sources.json` 继续作为哔哩哔哩源的兼容订阅，
-版本更新至 `20261210`，下载地址转向统一书源仓库，已有订阅无需重复添加。
-根目录原有 `sources_by_bili.jar` 和 `.dex` 继续保留，兼容直接引用这些文件的旧链接。
+本仓库的 `external_sources.json` 和原始B站 jar/dex 继续作为独立B站包的旧兼容入口保留；
+它不会自动替换为不同入口包名。新用户和需要三源合并包的用户请使用上方唯一主订阅。
 
-完整说明和验证范围见 [统一书源仓库](https://github.com/smdbhlll/tingshu-sources)。
+验证范围与构建方式见 [统一源仓库说明](https://github.com/smdbhlll/tingshu-sources)。
